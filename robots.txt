@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://angeladesouza.com/sitemap.xml
